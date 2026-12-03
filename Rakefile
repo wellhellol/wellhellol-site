@@ -13,10 +13,11 @@ task :deploy => [:clean, "frontend:build"] do
   Bridgetown::Commands::Build.start
 end
 
-desc "Build the site in a test environment"
-task :test do
+desc "Build the site in a test environment, then run the tests against the output"
+task test: [:clean, "frontend:build"] do
   ENV["BRIDGETOWN_ENV"] = "test"
   Bridgetown::Commands::Build.start
+  sh "ruby", "-Itest", "-e", 'Dir["test/**/*_test.rb"].each { |file| require_relative file }'
 end
 
 desc "Runs the clean command"
