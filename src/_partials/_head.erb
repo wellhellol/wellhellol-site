@@ -1,13 +1,15 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title><%= metadata.title %>, <%= metadata.tagline.downcase %> in <%= metadata.location %></title>
-<meta name="description" content="<%= metadata.description %>" />
+<% title = search_title || "#{metadata.title}, #{metadata.tagline.downcase} in #{metadata.location}" %>
+<% description = search_description || metadata.description %>
+<title><%= title %></title>
+<meta name="description" content="<%= description %>" />
 <% if noindex %>
 <meta name="robots" content="noindex, nofollow" />
 <% end %>
 
-<meta property="og:title" content="<%= metadata.title %>, <%= metadata.tagline.downcase %>" />
-<meta property="og:description" content="<%= metadata.description %>" />
+<meta property="og:title" content="<%= search_title || "#{metadata.title}, #{metadata.tagline.downcase}" %>" />
+<meta property="og:description" content="<%= description %>" />
 <meta property="og:type" content="website" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />

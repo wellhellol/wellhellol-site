@@ -1,69 +1,24 @@
-# Bridgetown Website README
+# wellhellol-site
 
-Welcome to your new Bridgetown website! You can update this README file to provide additional context and setup information for yourself or other contributors.
+The source for [wellhellol.com](https://wellhellol.com), built with [Bridgetown](https://www.bridgetownrb.com) and deployed to GitHub Pages on every push to `main`.
 
-## Table of Contents
-
-- [Bridgetown Website README](#bridgetown-website-readme)
-  - [Table of Contents](#table-of-contents)
-  - [Prerequisites](#prerequisites)
-  - [Install](#install)
-  - [Development](#development)
-    - [Commands](#commands)
-  - [Deployment](#deployment)
-  - [Contributing](#contributing)
-
-## Prerequisites
-
-- [Ruby](https://www.ruby-lang.org/en/downloads/)
-  - `>= 3.3`
-- [Bridgetown gem](https://gems.bridgetownrb.com/)
-  - `gem install bridgetown -N`
-- [Node](https://nodejs.org)
-  - `>= 22`
-
-## Install
+## Run locally
 
 ```sh
-cd bridgetown-site-folder
 bundle install && npm install
+bin/bridgetown start
 ```
-> Learn more: [Bridgetown Getting Started Documentation](https://www.bridgetownrb.com/docs/).
 
-## Development
+Then open [localhost:4000](http://localhost:4000).
 
-To start your site in development mode, run `bin/bridgetown start` and navigate to [localhost:4000](https://localhost:4000/)!
-
-Check out [plugins](https://www.bridgetownrb.com/plugins/) if you're looking to add functionality or a theme to your site.
-
-### Commands
+## Tests
 
 ```sh
-# running locally
-bin/bridgetown start
-
-# build & deploy to production
-bin/bridgetown deploy
-
-# load the site up within a Ruby console (IRB)
-bin/bridgetown console
+bin/bridgetown test
 ```
 
-> Learn more: [Bridgetown CLI Documentation](https://www.bridgetownrb.com/docs/command-line-usage)
+This cleans the output folder, builds the frontend and the site, and then runs every file in `test/` against the built pages. The tests run locally only; the deploy workflow doesn't run them.
 
-## Deployment
+## Screenshots
 
-You can deploy Bridgetown sites on hosts like statichost.eu and Render as well as traditional web servers by simply building and copying the output folder to your HTML root.
-
-> Read the [Bridgetown Deployment Documentation](https://www.bridgetownrb.com/docs/deployment) for more information.
-
-## Contributing
-
-If repo is on GitHub:
-
-1. Fork it
-2. Clone the fork using `git clone` to your local development machine.
-3. Create your feature branch (`git checkout -b my-new-feature`)
-4. Commit your changes (`git commit -am 'Add some feature'`)
-5. Push to the branch (`git push origin my-new-feature`)
-6. Create a new Pull Request
+The Purple Pockets screenshots on the projects page live in `src/images/`. To retake them, run Purple Pockets locally on port 3000, sign out, and capture its home page and an item page (currently `/items/amaranth`) with headless Firefox at 1200 px wide, using a fresh profile. Save them as JPEGs under 200 KB, and update the sizes in `src/_data/projects.yml` if they change.
