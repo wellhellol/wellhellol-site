@@ -29,7 +29,7 @@ class ProjectsTest < Minitest::Test
     images = @html.scan(%r{<img[^>]*>})
     assert_equal 2, images.size
 
-    alts = images.map { |image| image[/alt="([^"]*)"/, 1].to_s }
+    alts = images.map { |image| image[/alt="([^"]*)"/, 1].to_s.strip }
     assert alts.none?(&:empty?)
     assert_equal alts.uniq, alts
 
@@ -41,6 +41,7 @@ class ProjectsTest < Minitest::Test
       file = output_path(image[/src="([^"]*)"/, 1])
       assert File.exist?(file), "#{file} is missing"
       assert_operator File.size(file), :<, 200 * 1024
+      assert_equal jpeg_size(file), [image[/width="(\d+)"/, 1].to_i, image[/height="(\d+)"/, 1].to_i], "#{file} size attributes"
     end
   end
 
@@ -50,8 +51,17 @@ class ProjectsTest < Minitest::Test
 
     assert_includes title, "Projects"
     assert_includes description, "Purple Pockets"
+    assert_includes description, "When Did I Last?"
     assert_includes @html, %(<meta property="og:title" content="#{title}" />)
     assert_includes @html, %(<meta property="og:description" content="#{description}" />)
+  end
+
+  def test_each_project_shows_its_name_tagline_and_body
+    projects_data.flat_map { |group| group["items"] }.each do |project|
+      assert_match %r{<h4><a href="#{Regexp.escape(project["url"])}">#{Regexp.escape(project["name"])}</a></h4>}, @html
+      assert_includes @html, project["tagline"]
+      assert_includes @html, project["body"]
+    end
   end
 
   def test_stays_indexable
