@@ -1,0 +1,26 @@
+- title: iPhone apps
+  items:
+    - name: When Did I Last?
+      url: https://whendidilast.wellhellol.com
+      tagline: One tap logs it, one glance tells you when.
+      body: >-
+        Water the plants? Get a new toothbrush? Take my meds? A tiny iPhone app built for ADHD brains, with everything kept on your iPhone.
+
+- title: On the web
+  items:
+    - name: Purple Pockets
+      url: https://purplepockets.app
+      tagline: Finish the Community Center, one bundle at a time.
+      body: >-
+        A free, fan-made tracker for Stardew Valley that shows where, when, and how to get every bundle item.
+      screenshots:
+        - src: /images/purple-pockets-home.jpg
+          width: 1200
+          height: 740
+          alt: >-
+            The Purple Pockets home page, with the headline "Finish the Community Center, one bundle at a time." beside a Spring Foraging Bundle checklist.
+        - src: /images/purple-pockets-item.jpg
+          width: 1200
+          height: 740
+          alt: >-
+            The Purple Pockets page for Amaranth, showing its season, weather, time, and quality, where to find it, and the rest of the Dye Bundle.

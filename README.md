@@ -67,3 +67,15 @@ If repo is on GitHub:
 4. Commit your changes (`git commit -am 'Add some feature'`)
 5. Push to the branch (`git push origin my-new-feature`)
 6. Create a new Pull Request
+
+## Tests
+
+```sh
+bin/bridgetown test
+```
+
+This cleans the output folder, builds the frontend and the site, and then runs every file in `test/` against the built pages. The tests run locally only; the deploy workflow doesn't run them.
+
+## Screenshots
+
+The Purple Pockets screenshots on the projects page live in `src/images/`. To retake them, run Purple Pockets locally on port 3000, sign out, and capture its home page and an item page (currently `/items/amaranth`) with headless Firefox at 1200 px wide, using a fresh profile. Crop both to 1200 by 740, save them as JPEGs under 200 KB, and update the sizes in `src/_data/projects.yml` if they change.

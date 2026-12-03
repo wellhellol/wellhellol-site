@@ -1,0 +1,33 @@
+---
+layout: default
+search_title: Projects by L Abinante
+search_description: >-
+  Things L Abinante has built, including When Did I Last?, an iPhone app for the little things, and Purple Pockets, a Stardew Valley bundle tracker.
+---
+
+<section class="page-intro">
+  <h1><span class="hl">Projects</span></h1>
+  <p class="lede">Things I've built for myself, from the first sketch to launch day.</p>
+</section>
+
+<% site.data.projects.each do |group| %>
+  <section>
+    <h2><span class="hl"><%= group.title %></span></h2>
+    <div class="cards">
+      <% group.items.each do |project| %>
+        <article class="card project">
+          <h4><a href="<%= project.url %>"><%= project.name %></a></h4>
+          <p class="project-tagline"><%= project.tagline %></p>
+          <p><%= project.body %></p>
+          <% if project.screenshots %>
+            <div class="shots">
+              <% project.screenshots.each do |shot| %>
+                <img src="<%= relative_url shot.src %>" width="<%= shot.width %>" height="<%= shot.height %>" alt="<%= shot.alt %>" loading="lazy" />
+              <% end %>
+            </div>
+          <% end %>
+        </article>
+      <% end %>
+    </div>
+  </section>
+<% end %>

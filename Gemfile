@@ -36,6 +36,10 @@ gem "bridgetown", "~> 2.2.2"
 gem "falcon"
 
 
+group :test do
+  gem "minitest"
+end
+
 # Uncomment to use the Inspectors API to manipulate the output
 # of your HTML or XML resources:
 # gem "nokogiri", "~> 1.18"

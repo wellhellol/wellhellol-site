@@ -1,12 +1,15 @@
 <!doctype html>
 <html lang="<%= site.locale %>">
   <head>
-    <%= render "head", metadata: site.metadata, noindex: data.noindex %>
+    <%= render "head", metadata: site.metadata, noindex: data.noindex, search_title: data.search_title, search_description: data.search_description %>
   </head>
   <body>
     <header class="top">
       <a class="name" href="<%= relative_url '/' %>"><%= site.metadata.title %></a>
-      <a href="mailto:<%= site.metadata.email %>"><%= site.metadata.email %></a>
+      <nav aria-label="Main">
+        <a href="<%= relative_url '/projects/' %>"<% if resource.relative_url == relative_url('/projects/') %> aria-current="page"<% end %>>Projects</a>
+        <a href="mailto:<%= site.metadata.email %>"><%= site.metadata.email %></a>
+      </nav>
     </header>
 
     <main>
