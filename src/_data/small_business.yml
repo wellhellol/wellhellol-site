@@ -1,16 +1,30 @@
 headline: Less copying and pasting. More time for your customers.
 intro: >-
-  I'm a software engineer in Portland. Since summer I've been building the behind-the-scenes systems for Ebb & Ember Floating Saunas, a local wellness business: bookings that flow into their email marketing, event sign-ups, and alerts when anything breaks. I can build the same kind of thing for you.
+  I'm a software engineer in Portland. I connect the tools your business already uses, and build small custom apps when nothing off the shelf fits.
+subintro: >-
+  Bookings, email lists, calendars, spreadsheets and Slack that update each other, so nobody copies details between tabs.
+cta: Book a free 30-minute chat
 
+promises:
+  - title: Fixed prices.
+    body: You know the cost before any work starts.
+  - title: Your accounts stay yours.
+    body: Every tool and login is in your name.
+  - title: Plain language.
+    body: You get a simple guide to everything I set up.
+
+packages_note: Starting prices. We agree on the exact scope and price before anything begins.
+
+also_card:
+  label: Also
+  title: Smaller one-offs
 also:
+  - title: Event sign-ups
+    price: from $1,500
+    body: RSVPs that close at a headcount and add guests to your email list.
   - title: Moving your customer list
     price: from $2,000
-    body: >-
-      Switching email or CRM tools? I move your customers and their purchase history over, and carry every unsubscribe with them, so nobody who opted out hears from you again.
-  - title: Forms and event sign-ups
-    price: from $1,500
-    body: >-
-      RSVPs and feedback forms that close themselves at a headcount or a date, add people to your email list, and let your team know in Slack.
+    body: A switch to a new email tool, with every unsubscribe carried over.
 
 proof:
   - title: Every customer on the mailing list
@@ -19,9 +33,6 @@ proof:
   - title: A safe switch to a new email tool
     body: >-
       Moved their whole customer list and booking history to a new email platform, carrying over every unsubscribe so the first email didn't reach anyone who had opted out.
-  - title: Event RSVPs
-    body: >-
-      A live headcount and guest list for events, with a Slack alert as an event fills up.
   - title: Today's bookings at a glance
     body: >-
       A simple staff page showing who's booked and when, which their booking system couldn't show on its own.
@@ -29,17 +40,32 @@ proof:
     body: >-
       If a connection ever fails, the team hears about it in Slack before a customer notices.
 
+quote:
+  text: >-
+    L took hours of copying and pasting off our plates every week, and our bookings have grown since the new setup went in. They explain everything in plain language and are genuinely easy to work with.
+  who: Jonah Moses, co-founder at Ebb & Ember
+
 tools: >-
   Tools I've connected so far include Periode, ActiveCampaign, SendGrid, Stripe, Slack, Google Workspace, and Airtable. If yours isn't on the list, I'll check whether it can be connected before we agree on anything.
 
-steps:
-  - A free 30-minute chat about what's eating your time.
-  - A short written plan with a fixed price, in plain language.
-  - I build it and test it with your real bookings and customers.
-  - You get a simple guide to what was set up, and I'm reachable if anything breaks.
+process:
+  - title: Chat
+    body: A free 30 minutes about what's eating your time.
+  - title: Plan
+    body: A short written plan with a fixed price.
+  - title: Build
+    body: Tested with your real bookings and customers.
+  - title: Hand-off
+    body: A plain guide, and I'm reachable if anything breaks.
+process_note: >-
+  Projects are paid half up front and half on delivery. You pay tools like Stripe and hosting directly.
+
+closing:
+  heading: What do you wish your software did?
+  body: >-
+    Tell me what's broken, slow or copied by hand. I'll reply within a couple of days.
 
 headings:
-  packages: Popular projects
-  also: Bigger builds
+  packages: Ways I can help
   proof: What I built for Ebb & Ember
   steps: How we'd work together

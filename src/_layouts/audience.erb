@@ -2,43 +2,75 @@
 layout: default
 ---
 <%
-  # Each audience page names its data file and its group in services.yml
+  # Each audience page names its data file and its group in services.yml.
+  # Sections below that check for a key only show when the page's data has it.
   meta = site.metadata
   page = site.data[data.audience]
   packages = page.packages || site.data.services[data.service_group].items
+  cta = page.cta || meta.cta
 %>
 
 <section class="hero">
   <h1><span class="hl"><%= page.headline %></span></h1>
   <div>
     <p class="lede"><%= page.intro %></p>
-    <a class="cta" href="mailto:<%= meta.email %>"><%= meta.cta %></a>
+    <% if page.subintro %>
+      <p class="soft"><%= page.subintro %></p>
+    <% end %>
+    <a class="cta" href="mailto:<%= meta.email %>"><%= cta %></a>
   </div>
 </section>
 
+<% if page.promises %>
+  <section class="promises">
+    <ul>
+      <% page.promises.each do |promise| %>
+        <li><strong><%= promise.title %></strong> <%= promise.body %></li>
+      <% end %>
+    </ul>
+  </section>
+<% end %>
+
 <section>
   <h2><span class="hl"><%= page.headings.packages %></span></h2>
+  <% if page.packages_note %>
+    <p class="soft section-note"><%= page.packages_note %></p>
+  <% end %>
   <div class="cards cards-row">
     <% packages.each do |item| %>
       <article class="card package">
+        <% if item.label %>
+          <p class="package-label"><%= item.label %></p>
+        <% end %>
         <h4><%= item.title %></h4>
         <p class="package-price"><%= item.price %></p>
         <p class="soft"><%= item.timeline %></p>
         <p><%= item.body %></p>
-        <ul>
-          <% item.includes.each do |line| %>
-            <li><%= line %></li>
+        <% unless data.compact_packages %>
+          <ul>
+            <% item.includes.each do |line| %>
+              <li><%= line %></li>
+            <% end %>
+          </ul>
+          <% if item.note %>
+            <p class="soft"><%= item.note %></p>
           <% end %>
-        </ul>
-        <% if item.note %>
-          <p class="soft"><%= item.note %></p>
+        <% end %>
+      </article>
+    <% end %>
+    <% if page.also_card %>
+      <article class="card package package-also">
+        <p class="package-label"><%= page.also_card.label %></p>
+        <h4><%= page.also_card.title %></h4>
+        <% page.also.each do |item| %>
+          <p><strong><%= item.title %></strong>, <%= item.price %>. <%= item.body %></p>
         <% end %>
       </article>
     <% end %>
   </div>
 </section>
 
-<% if page.also %>
+<% if page.also && !page.also_card %>
   <section>
     <h2><span class="hl"><%= page.headings.also %></span></h2>
     <div class="cards cards-row">
@@ -55,14 +87,31 @@ layout: default
 
 <section>
   <h2><span class="hl"><%= page.headings.proof %></span></h2>
-  <div class="jobs">
-    <% page.proof.each do |item| %>
-      <div class="job">
-        <h4><%= item.title %></h4>
-        <p><%= item.body %></p>
-      </div>
-    <% end %>
-  </div>
+  <% if page.quote %>
+    <div class="proof">
+      <ul class="jobs">
+        <% page.proof.each do |item| %>
+          <li class="job">
+            <h4><%= item.title %></h4>
+            <p><%= item.body %></p>
+          </li>
+        <% end %>
+      </ul>
+      <figure class="quote-card">
+        <blockquote>"<%= page.quote.text %>"</blockquote>
+        <figcaption class="soft"><%= page.quote.who %></figcaption>
+      </figure>
+    </div>
+  <% else %>
+    <div class="jobs">
+      <% page.proof.each do |item| %>
+        <div class="job">
+          <h4><%= item.title %></h4>
+          <p><%= item.body %></p>
+        </div>
+      <% end %>
+    </div>
+  <% end %>
   <% if page.tools %>
     <p class="soft tools"><%= page.tools %></p>
   <% end %>
@@ -70,15 +119,35 @@ layout: default
 
 <section>
   <h2><span class="hl"><%= page.headings.steps %></span></h2>
-  <ol class="steps">
-    <% page.steps.each do |step| %>
-      <li><%= step %></li>
-    <% end %>
-  </ol>
-  <ul class="terms">
-    <% site.data.pricing_terms.each do |term| %>
-      <li><%= term %></li>
-    <% end %>
-  </ul>
-  <a class="cta" href="mailto:<%= meta.email %>"><%= meta.cta %></a>
+  <% if page.process %>
+    <ol class="jobs process">
+      <% page.process.each do |step| %>
+        <li class="job">
+          <h4><%= step.title %></h4>
+          <p><%= step.body %></p>
+        </li>
+      <% end %>
+    </ol>
+    <p class="soft"><%= page.process_note %></p>
+  <% else %>
+    <ol class="steps">
+      <% page.steps.each do |step| %>
+        <li><%= step %></li>
+      <% end %>
+    </ol>
+    <ul class="terms">
+      <% site.data.pricing_terms.each do |term| %>
+        <li><%= term %></li>
+      <% end %>
+    </ul>
+    <a class="cta" href="mailto:<%= meta.email %>"><%= cta %></a>
+  <% end %>
 </section>
+
+<% if page.closing %>
+  <section class="closing">
+    <h2><span class="hl"><%= page.closing.heading %></span></h2>
+    <p><%= page.closing.body %></p>
+    <a class="cta" href="mailto:<%= meta.email %>"><%= cta %></a>
+  </section>
+<% end %>

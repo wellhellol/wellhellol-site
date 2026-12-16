@@ -500,3 +500,124 @@ main > section:nth-of-type(6n + 6) > h2 .hl { background: var(--lavender); }
     grid-template-columns: 1fr;
   }
 }
+
+/* Shops page: promises strip, card labels, quote beside the proof, process columns, closing band */
+.promises {
+  margin: 0 -1.5rem;
+  padding: 1.75rem 1.5rem;
+  background: var(--mint-tint);
+}
+
+.promises ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem 2.5rem;
+}
+
+.section-note {
+  max-width: 40rem;
+  margin: -0.75rem 0 2.25rem;
+}
+
+.package-label {
+  margin-bottom: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--soft);
+}
+
+.card.package-also {
+  background: var(--peach-tint);
+  border-color: var(--peach-tint);
+}
+
+.proof {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.proof .jobs {
+  grid-template-columns: 1fr;
+  margin-bottom: 0;
+}
+
+.quote-card {
+  position: relative;
+  margin-top: 1.5rem;
+  padding: 1.75rem 1.5rem 1.25rem;
+  background: var(--lavender-tint);
+  transform: rotate(0.5deg);
+}
+
+.quote-card::before {
+  content: "";
+  position: absolute;
+  top: -0.7rem;
+  left: 1.5rem;
+  width: 5.5rem;
+  height: 1.3rem;
+  background: var(--blush);
+  opacity: 0.85;
+  transform: rotate(-3deg);
+}
+
+.process {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0 2rem;
+  counter-reset: step;
+}
+
+.process .job {
+  border-top-width: 0.6rem;
+}
+
+.process h4::before {
+  counter-increment: step;
+  content: counter(step) ". ";
+}
+
+.closing {
+  margin: 2rem -1.5rem 0;
+  padding: 3rem 1.5rem;
+  background: var(--periwinkle-tint);
+}
+
+main > section.closing > h2 .hl {
+  background: var(--chartreuse);
+}
+
+.closing p {
+  max-width: 40rem;
+}
+
+@media (max-width: 800px) {
+  .promises ul,
+  .proof {
+    grid-template-columns: 1fr;
+  }
+
+  .process {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .promises,
+  .closing {
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .process {
+    grid-template-columns: 1fr;
+  }
+}
