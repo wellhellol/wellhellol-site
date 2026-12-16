@@ -38,59 +38,32 @@
 
 - title: For small businesses
   items:
-    - label: Start here
-      title: Busywork check-up
+    - title: Automate your busywork
       body: >-
-        An hour watching how work really moves through your week, then a written map with your three biggest time sinks and a fixed price to fix each.
-      price: Free
-      timeline: One hour, plus a written map
-      includes:
-        - An hour watching how bookings, email, and payments move through your week
-        - A written map of how information flows between your tools
-        - Your three biggest time sinks, each with a fixed price to fix it
-        - No obligation to go ahead with any of it
-
-    - label: Automation
-      title: Connect two tools
-      body: >-
-        One job, done for good. A new booking lands on your email list, a form fills your spreadsheet, a sale pings Slack. With an alert if it ever stops.
+        Bookings, email, calendars, and spreadsheets that update each other, so nobody copies details between tabs.
       price: from $1,000
-      timeline: One to two weeks
+      timeline: One to three weeks
       includes:
-        - Connecting two tools, like your booking system and your email list
-        - An alert if the connection ever stops working
-        - Testing with your real bookings and customers
+        - A chat to map how information moves through your business
+        - Connecting tools like your booking system, email list, calendar, and spreadsheets
+        - An alert if a connection ever stops working
         - A plain-language guide to what was set up
       note: $1,000 covers one connection. Bigger setups are quoted up front.
 
-    - label: Automation
-      title: Connected front desk
+    - title: Online booking and payments
       body: >-
-        Booking, payments, gift cards and your email list working as one, so every customer is tagged and followed up automatically. The Ebb & Ember setup.
-      price: from $3,500
-      timeline: Three to five weeks
+        Booking and checkout set up so money and customer details land in the right place.
+      price: from $2,500
+      timeline: Two to four weeks
       includes:
-        - Setting up or fixing online booking, Stripe checkout, deposits, and gift cards
-        - Every customer added to your email list, tagged by membership and purchase history
-        - Follow-up emails that send themselves
-        - Alerts when anything breaks, and testing with real bookings before launch
+        - Setting up or fixing online booking
+        - Stripe checkout, deposits, or gift cards
+        - Customer details flowing into your email list or CRM
+        - Testing with real bookings before launch
 
-    - label: Custom app
-      title: A tool made for your shop
+    - title: Monthly care plan
       body: >-
-        The page your software can't show you. A today's-schedule screen for staff, member check-in, an intake form, a simple inventory or waitlist.
-      price: from $4,000
-      timeline: Three to six weeks
-      includes:
-        - A short written plan of what the tool does, agreed before any work starts
-        - A simple web app your staff can open on any phone, tablet, or computer
-        - Connected to the booking and payment tools you already use
-        - Hosting set up in your name, with a plain-language guide
-
-    - label: Ongoing
-      title: Monthly care plan
-      body: >-
-        Up to three hours of fixes and small changes, updates kept current, and a reply within one business day when something breaks.
+        A few hours a month for fixes, small changes, and keeping things running, including whatever your last developer left behind.
       price: $500 a month
       timeline: Month to month
       includes:
@@ -98,3 +71,4 @@
         - Keeping your software and connections up to date
         - A reply within one business day when something breaks
       note: Unused hours don't roll over.
+

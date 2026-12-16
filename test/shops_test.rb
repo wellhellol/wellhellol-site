@@ -9,7 +9,7 @@ class ShopsTest < Minitest::Test
   def setup
     @html = page(PATH)
     @copy = data("small_business")
-    @packages = data("services")[1]["items"]
+    @packages = @copy["packages"]
   end
 
   def test_stays_unlinked_from_the_home_page
@@ -104,19 +104,4 @@ class ShopsTest < Minitest::Test
     assert_includes band, html(@copy["cta"])
   end
 
-  def test_home_and_pricing_pages_pick_up_the_new_packages
-    home = page("index.html")
-    rates = page("rates-q7m4/index.html")
-
-    @packages.each do |item|
-      assert_includes home, html(item["title"])
-      assert_includes home, html(item["body"])
-      assert_includes rates, html(item["title"])
-      item["includes"].each { |line| assert_includes rates, html(line) }
-    end
-  end
-
-  def test_pricing_terms_mention_the_free_check_up
-    assert data("pricing_terms").any? { |term| term.include?(@packages.first["title"].downcase) }
-  end
 end
