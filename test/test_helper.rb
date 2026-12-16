@@ -1,5 +1,6 @@
 require "minitest/autorun"
 require "yaml"
+require "cgi"
 
 # Reads pages from the built site, so every test checks what visitors get.
 module BuiltSite
@@ -13,8 +14,22 @@ module BuiltSite
     File.join(OUTPUT, path)
   end
   
+  def data(name)
+    YAML.load_file(File.expand_path("../src/_data/#{name}.yml", __dir__))
+  end
+
   def projects_data
-    YAML.load_file(File.expand_path("../src/_data/projects.yml", __dir__))
+    data("projects")
+  end
+
+  # Text as it appears in the built HTML, with &, <, > and quotes escaped.
+  def html(text)
+    CGI.escapeHTML(text)
+  end
+
+  # The outer HTML of the first element with this tag and class.
+  def element(html, tag, css_class)
+    html[%r{<#{tag}[^>]*class="[^"]*\b#{css_class}\b[^"]*"[^>]*>.*?</#{tag}>}m]
   end
   
   # Reads a JPEG's pixel size from its start-of-frame marker.
