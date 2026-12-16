@@ -15,6 +15,33 @@ promises:
 
 packages_note: Starting prices. We agree on the exact scope and price before anything begins.
 
+packages:
+- label: Start here
+  title: Busywork check-up
+  body: An hour watching how work really moves through your week, then a written map with your three biggest time sinks and a fixed price to fix each.
+  price: Free
+  timeline: One hour, plus a written map
+- label: Automation
+  title: Connect two tools
+  body: One job, done for good. A new booking lands on your email list, a form fills your spreadsheet, a sale pings Slack. With an alert if it ever stops.
+  price: from $1,000
+  timeline: One to two weeks
+- label: Automation
+  title: Connected front desk
+  body: Booking, payments, gift cards and your email list working as one, so every customer is tagged and followed up automatically. The Ebb & Ember setup.
+  price: from $3,500
+  timeline: Three to five weeks
+- label: Custom app
+  title: A tool made for your shop
+  body: The page your software can't show you. A today's-schedule screen for staff, member check-in, an intake form, a simple inventory or waitlist.
+  price: from $4,000
+  timeline: Three to six weeks
+- label: Ongoing
+  title: Monthly care plan
+  body: Up to three hours of fixes and small changes, updates kept current, and a reply within one business day when something breaks.
+  price: "$500 a month"
+  timeline: Month to month
+
 also_card:
   label: Also
   title: Smaller one-offs
