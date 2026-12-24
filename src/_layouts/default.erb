@@ -8,6 +8,7 @@
       <a class="name" href="<%= relative_url '/' %>"><%= site.metadata.title %></a>
       <nav aria-label="Main">
         <a href="<%= relative_url '/projects/' %>"<% if resource.relative_url == relative_url('/projects/') %> aria-current="page"<% end %>>Projects</a>
+        <a href="<%= relative_url '/resume/' %>"<% if resource.relative_url == relative_url('/resume/') %> aria-current="page"<% end %>>Resume</a>
         <a href="mailto:<%= site.metadata.email %>"><%= site.metadata.email %></a>
       </nav>
     </header>
