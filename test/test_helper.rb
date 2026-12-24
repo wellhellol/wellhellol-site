@@ -1,6 +1,7 @@
 require "minitest/autorun"
 require "yaml"
 require "cgi"
+require "date"
 
 # Reads pages from the built site, so every test checks what visitors get.
 module BuiltSite

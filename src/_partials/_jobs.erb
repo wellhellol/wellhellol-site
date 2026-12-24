@@ -1,0 +1,9 @@
+<ol class="jobs">
+  <% jobs.each do |job| %>
+    <li class="job">
+      <p class="soft"><%= job.years %></p>
+      <h4><%= job.company %></h4>
+      <p><%= job.body %></p>
+    </li>
+  <% end %>
+</ol>

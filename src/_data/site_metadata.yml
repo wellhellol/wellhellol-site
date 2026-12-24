@@ -1,7 +1,7 @@
 title: L Abinante
 tagline: Software engineer
 email: l@wellhellol.com
-linkedin: https://www.linkedin.com/in/l-the-sloth/
+linkedin: https://www.linkedin.com/in/wellhellol/
 github: https://github.com/wellhellol
 apps: https://apps.wellhellol.com
 location: Portland, Oregon
@@ -10,5 +10,6 @@ lede: >-
   I'm a software engineer in Portland, Oregon. I spent three years building Stripe's billing and invoicing tools, and two years before that at GitHub. These days I help startups build and fix their web apps, and small businesses with the software that runs their day: payments, bookings, and all the tools that need to talk to each other.
 facts: Available for hire, full-time or contract. Remote, on Pacific time.
 cta: Email me about your project
+hire_cta: Email me
 description: >-
   L Abinante is a software engineer in Portland who helps tech teams with Rails, iOS, Stripe billing, and integrations, and helps small businesses with bookings, payments, and connecting their tools.

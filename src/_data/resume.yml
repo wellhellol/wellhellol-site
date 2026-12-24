@@ -1,0 +1,48 @@
+intro: >-
+  I'm a software engineer in Portland, Oregon, and I've been building Rails apps since 2013. I like APIs, billing, integrations, and helping the engineers around me do their best work.
+availability: Available for hire, full-time or contract. Remote, on Pacific time.
+
+selected:
+  - company: Stripe
+    years: 2020 to 2022
+    body: >-
+      Built and hardened the Invoicing and Billing APIs businesses use for invoices and subscriptions. Founding engineer on the Commerce API team, where I co-led the first API design and helped launch a new product line in under 18 months while the team grew from 8 to 80 engineers. Also rebuilt the code review training and engineering onboarding.
+
+  - company: GitHub
+    years: 2017 to 2019
+    body: >-
+      Technical lead for GitHub Projects in the github.com Rails monolith. Owned Issues, Milestones, Labels, and Assignees, built REST and GraphQL APIs, and audited the Projects API permissions with the security team.
+
+  - company: Recast
+    years: 2024 to 2026
+    body: >-
+      Built and owned integrations with Stripe and Airtable, plus sign-in with AWS Cognito and fine-grained permissions with Amazon Verified Permissions. Also built AI features and an internal Claude plugin marketplace.
+
+more:
+  - company: Ebb & Ember Floating Saunas
+    years: 2026 to now
+    body: >-
+      Built and run the customer platform for a Portland wellness business, part-time. Bookings and purchases flow straight into their email marketing, with a Slack assistant on top.
+
+  - company: YearOne
+    years: Between 2022 and 2024
+    body: Software engineering, after Stripe and before Recast.
+
+  - company: HashiCorp
+    years: "2017"
+    body: Software engineer on Terraform Enterprise.
+
+  - company: New Relic
+    years: 2014 to 2017
+    body: Software engineer on APM and Alerting, and interim engineering manager for APM.
+
+  - company: Instructure
+    years: 2013 to 2014
+    body: Software engineer on Canvas, the learning management system.
+
+skills: >-
+  Ruby, Rails, Sorbet, JavaScript, TypeScript, React, REST and GraphQL APIs, Stripe, AWS, Terraform, and iOS.
+
+education:
+  - Master of Arts, gender studies and literature, San Francisco State University
+  - Bachelor of Arts, women's studies and psychology, University of California, Davis

@@ -9,7 +9,7 @@ layout: default
   <div>
     <p class="lede"><%= meta.lede %></p>
     <p class="soft">Rails and <a href="<%= meta.apps %>">iOS</a> are my specialties. <%= meta.facts %></p>
-    <a class="cta" href="mailto:<%= meta.email %>"><%= meta.cta %></a>
+    <a class="cta" href="mailto:<%= meta.email %>"><%= meta.hire_cta %></a>
   </div>
 </section>
 
@@ -20,15 +20,7 @@ layout: default
 
 <section>
   <h2><span class="hl">Where I've worked</span></h2>
-  <ol class="jobs">
-    <% work.selected.each do |job| %>
-      <li class="job">
-        <p class="soft"><%= job.years %></p>
-        <h4><%= job.company %></h4>
-        <p><%= job.body %></p>
-      </li>
-    <% end %>
-  </ol>
+  <%= render "jobs", jobs: work.selected %>
   <p class="soft"><%= work.earlier %></p>
 </section>
 
@@ -48,5 +40,5 @@ layout: default
 <section>
   <h2><span class="hl">Say hello</span></h2>
   <p><%= work.contact %></p>
-  <a class="cta" href="mailto:<%= meta.email %>"><%= meta.cta %></a>
+  <a class="cta" href="mailto:<%= meta.email %>"><%= meta.hire_cta %></a>
 </section>
