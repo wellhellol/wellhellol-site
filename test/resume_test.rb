@@ -9,7 +9,7 @@ class ResumeTest < Minitest::Test
   end
 
   def test_leads_with_stripe_github_and_recast
-    companies = @html.scan(%r{<h4>(.*?)</h4>}m).flatten
+    companies = @html.scan(%r{<li class="job">.*?<h4>(.*?)</h4>}m).flatten
     assert_equal %w[Stripe GitHub Recast], companies.first(3)
   end
 
@@ -19,6 +19,23 @@ class ResumeTest < Minitest::Test
       assert_includes @html, html(job["years"])
       assert_includes @html, html(job["body"])
     end
+  end
+
+  def test_shows_the_ai_work_before_the_jobs
+    work = @resume["ai_work"]
+    work["points"].each { |point| assert_includes @html, html(point) }
+    assert_operator @html.index(html(work["title"])), :<, @html.index("<h4>Stripe</h4>")
+  end
+
+  def test_shows_every_skill
+    @resume["skills"].each do |skill|
+      assert_includes @html, html(skill["name"])
+      assert_includes @html, html(skill["list"])
+    end
+  end
+
+  def test_keeps_the_phone_number_off_the_public_page
+    refute_match(/\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}/, @html)
   end
 
   def test_leaves_no_year_without_a_job
