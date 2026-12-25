@@ -1,32 +1,44 @@
 intro: >-
-  I'm a software engineer in Portland, Oregon, and I've been building Rails apps since 2013. I like APIs, billing, integrations, and helping the engineers around me do their best work.
+  Hard-wired to solve difficult problems at the intersection of people + technology. I've worked in Ruby since 2013, building public APIs, billing systems, and integrations at Stripe, GitHub, and startups, and most recently an AI system that lets one owner run five businesses and do the work of about 15 people. I'm a technical lead, mentor, and culture creator with the charisma to make complex work feel engaging and less like drudgery. I love to work hands-on in the code, implementing decisions and leaving things in a better state than I found them.
 availability: Available for hire, full-time or contract. Remote, on Pacific time.
+
+ai_work:
+  title: AI business management system for a five-business empire
+  note: Private client project
+  points:
+    - Designed and built a giant, overarching business information and project management system that lets one owner do the work of about 15 people across 5 businesses. Basically, it makes the entire empire possible.
+    - "It's a one-stop shop for literally anything and everything related to owning and running a business: emails, contacts, projects, tasks, deadlines, finances, loans, legal paperwork, tax filings, documents, files, notes, decisions, customer service, and more."
+    - "Built the PostgreSQL record and MCP server behind it: more than 230 named operations and 55 documented data views, so the AI never gets to freestyle with the data."
+    - "Got 8+ outside systems to play nicely together: Gmail, QuickBooks, Slack, text messaging, calendars, and rental, marina, and booking software."
+    - "Built the safety layer: owner approval for messages, a ten-minute hold on routine ones, logged access to sensitive values, and one big off switch."
+    - "Built a weekly report card for the AI itself: how many drafts go out unchanged, what the model costs, and how fast it responds."
 
 selected:
   - company: Stripe
     years: 2020 to 2022
     body: >-
-      Built and hardened the Invoicing and Billing APIs businesses use for invoices and subscriptions. Founding engineer on the Commerce API team, where I co-led the first API design and helped launch a new product line in under 18 months while the team grew from 8 to 80 engineers. Also rebuilt the code review training and engineering onboarding.
+      Founding engineer on the Commerce API team, where I co-led the initial API design and launched a new product line in under 18 months while the team grew from 8 to 80 engineers. Built and hardened the public APIs businesses rely on for invoices and subscriptions. Product security lead, and documentation lead because good APIs deserve good docs. Rebuilt the code review training and gave onboarding a full redesign.
 
   - company: GitHub
     years: 2017 to 2019
     body: >-
-      Technical lead for GitHub Projects in the github.com Rails monolith. Owned Issues, Milestones, Labels, and Assignees, built REST and GraphQL APIs, and audited the Projects API permissions with the security team.
+      Technical lead and full stack engineer for GitHub Projects, and proud owner of Issues, Milestones, Labels, and Assignees. Built REST and GraphQL APIs. Designed and built batched deploy tooling for my own team, then led its adoption across engineering.
 
   - company: Recast
     years: 2024 to 2026
     body: >-
-      Built and owned integrations with Stripe and Airtable, plus sign-in with AWS Cognito and fine-grained permissions with Amazon Verified Permissions. Also built AI features and an internal Claude plugin marketplace.
+      Built and owned third-party integrations in Rails: Stripe, Airtable, and AWS Cognito with Amazon Verified Permissions. Built product features on LLM APIs, and an internal Claude plugin marketplace.
 
 more:
   - company: Ebb & Ember Floating Saunas
     years: 2026 to now
     body: >-
-      Built and run the customer platform for a Portland wellness business, part-time. Bookings and purchases flow straight into their email marketing, with a Slack assistant on top.
+      Built and run the customer platform in Rails for a Portland wellness business, part-time (yes, the saunas float). Connected booking and purchase webhooks to the email marketing CRM, so nobody copies customer details by hand.
 
   - company: YearOne
-    years: Between 2022 and 2024
-    body: Software engineering, after Stripe and before Recast.
+    years: 2023 to 2024
+    body: >-
+      Principal engineer, and founding backend product engineer at an early-stage startup focused on engineering metrics. Architected and built multiple integrations against enterprise APIs, pulling in data both live and in background jobs, and wrote Ruby client libraries for those APIs.
 
   - company: HashiCorp
     years: "2017"
@@ -34,15 +46,22 @@ more:
 
   - company: New Relic
     years: 2014 to 2017
-    body: Software engineer on APM and Alerting, and interim engineering manager for APM.
+    body: Software engineer on APM and Alerting. Also stepped in as interim engineering manager for APM.
 
   - company: Instructure
     years: 2013 to 2014
     body: Software engineer on Canvas, the learning management system.
 
-skills: >-
-  Ruby, Rails, Sorbet, JavaScript, TypeScript, React, REST and GraphQL APIs, Stripe, AWS, Terraform, and iOS.
+skills:
+  - name: Languages and frameworks
+    list: Ruby, Rails, Sorbet, JavaScript, TypeScript, React, Hotwire, Tailwind, RSpec, Ember, Angular, iOS
+  - name: APIs and payments
+    list: REST, GraphQL, API design, invoicing, subscriptions, Stripe integrations, product security
+  - name: Infrastructure and tools
+    list: AWS (including Cognito and Verified Permissions), PostgreSQL, Redis, Sidekiq, Docker, Terraform, GitHub Actions, Jenkins
+  - name: AI
+    list: LLM APIs, MCP servers, AI agents, Claude Code, Claude plugins, Slack assistants
 
 education:
-  - Master of Arts, gender studies and literature, San Francisco State University
-  - Bachelor of Arts, women's studies and psychology, University of California, Davis
+  - Master of Arts, gender studies and literature, San Francisco State University, highest honors
+  - Bachelor of Arts, social and organizational psychology, and gender studies, University of California, Davis, highest honors

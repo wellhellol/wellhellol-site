@@ -2,7 +2,7 @@
 layout: default
 search_title: L Abinante's resume
 search_description: >-
-  L Abinante is a software engineer in Portland, Oregon, who has built billing APIs at Stripe, led GitHub Projects, and built integrations and AI features at Recast.
+  L Abinante is a software engineer in Portland, Oregon, who has built billing APIs at Stripe, led GitHub Projects, and built an AI system that helps one owner run five businesses.
 ---
 <% meta = site.metadata %>
 <% resume = site.data.resume %>
@@ -12,6 +12,17 @@ search_description: >-
   <p class="lede"><%= resume.intro %></p>
   <p class="soft"><%= resume.availability %></p>
   <a class="cta" href="mailto:<%= meta.email %>"><%= meta.hire_cta %></a>
+</section>
+
+<section>
+  <h2><span class="hl">Selected AI work</span></h2>
+  <h4><%= resume.ai_work.title %></h4>
+  <p class="soft"><%= resume.ai_work.note %></p>
+  <ul class="terms">
+    <% resume.ai_work.points.each do |point| %>
+      <li><%= point %></li>
+    <% end %>
+  </ul>
 </section>
 
 <section>
@@ -26,7 +37,11 @@ search_description: >-
 
 <section>
   <h2><span class="hl">Skills</span></h2>
-  <p><%= resume.skills %></p>
+  <ul class="terms">
+    <% resume.skills.each do |skill| %>
+      <li><strong><%= skill.name %>:</strong> <%= skill.list %></li>
+    <% end %>
+  </ul>
 </section>
 
 <section>
