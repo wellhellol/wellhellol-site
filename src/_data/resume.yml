@@ -33,7 +33,7 @@ more:
   - company: Ebb & Ember Floating Saunas
     years: 2026 to now
     body: >-
-      Built and run the customer platform in Rails for a Portland wellness business, part-time (yes, the saunas float). Connected booking and purchase webhooks to the email marketing CRM, so nobody copies customer details by hand.
+      Built and run the customer platform in Rails for a Portland wellness business, part-time (yes, the saunas float). Connected booking and purchase webhooks to the email marketing CRM, so nobody copies customer details by hand. Built a custom metrics page for the co-founders: occupancy, finances, memberships, and customer retention, plus projections that show how close their past guesses came.
 
   - company: YearOne
     years: 2023 to 2024
