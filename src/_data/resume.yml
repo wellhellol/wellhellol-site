@@ -54,11 +54,11 @@ more:
 
 skills:
   - name: Languages and frameworks
-    list: Ruby, Rails, Sorbet, JavaScript, TypeScript, React, Hotwire, Tailwind, RSpec, Ember, Angular, iOS
+    list: Ruby, Rails, Sorbet, JavaScript, TypeScript, React, Hotwire, Tailwind, RSpec, iOS
   - name: APIs and payments
     list: REST, GraphQL, API design, invoicing, subscriptions, Stripe integrations, product security
   - name: Infrastructure and tools
-    list: AWS (including Cognito and Verified Permissions), PostgreSQL, Redis, Sidekiq, Docker, Terraform, GitHub Actions, Jenkins
+    list: AWS (including Cognito and Verified Permissions), PostgreSQL, Redis, Sidekiq, Docker, Terraform, GitHub Actions
   - name: AI
     list: LLM APIs, MCP servers, AI agents, Claude Code, Claude plugins, Slack assistants
 
