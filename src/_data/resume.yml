@@ -9,7 +9,7 @@ ai_work:
     - Designed and built a giant, overarching business information and project management system that lets one owner do the work of about 15 people across 5 businesses. Basically, it makes the entire empire possible.
     - "It's a one-stop shop for literally anything and everything related to owning and running a business: emails, contacts, projects, tasks, deadlines, finances, loans, legal paperwork, tax filings, documents, files, notes, decisions, customer service, and more."
     - "Built the PostgreSQL record and MCP server behind it: more than 230 named operations and 55 documented data views, so the AI never gets to freestyle with the data."
-    - "Got 8+ outside systems to play nicely together: Gmail, QuickBooks, Slack, text messaging, calendars, and rental, marina, and booking software."
+    - "Built integrations so 13 outside systems play nicely together: Gmail, QuickBooks, Slack, text messaging, calendars, and booking, ads, and analytics tools."
     - "Built the human-in-the-loop guardrails: owner approval for messages, a ten-minute hold on routine ones, logged access to sensitive values, and one big off switch."
     - "Built weekly evals, aka a report card, for the AI itself: how many drafts go out unchanged, what the model costs, and how fast it responds."
 
