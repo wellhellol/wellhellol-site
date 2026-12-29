@@ -53,7 +53,7 @@ also:
 proof:
   - title: Stripe
     body: >-
-      Built and hardened the Invoicing and Billing APIs businesses use for subscriptions and invoices, and split legacy billing code into separate services. Also rebuilt the code review training and the two-week engineering onboarding.
+      Built and hardened the Invoicing and Billing APIs businesses use for subscriptions and invoices, and co-led the Commerce API, an entire ecommerce platform behind one API, from first design to beta. Also rebuilt the code review training and the two-week engineering onboarding.
   - title: GitHub
     body: >-
       Technical lead for GitHub Projects in the github.com Rails monolith. Audited the Projects API permissions with the security team and fixed the gaps.
